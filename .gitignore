@@ -1,0 +1,56 @@
+# =============================================================================
+# ReviewKit Project Files
+# =============================================================================
+.claude/
+.reviewkit/
+.specify/
+specs/
+CLAUDE.md
+
+# =============================================================================
+# Ignore Patterns
+# =============================================================================
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Local configuration
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+
+# Node.js (if used for testing)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ReviewKit generated backups
+CONVENTIONS.md.bak
